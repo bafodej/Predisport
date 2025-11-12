@@ -36,3 +36,5 @@ app.*.symbols
 *.log
 *.lock
 
+.metadata
+
